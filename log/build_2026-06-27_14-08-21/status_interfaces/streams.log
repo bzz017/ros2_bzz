@@ -1,0 +1,35 @@
+[0.013s] Invoking command in '/home/bzz/chapt3/topic_practice_ws/build/status_interfaces': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/bzz/chapt3/topic_practice_ws/src/status_interfaces -DCMAKE_INSTALL_PREFIX=/home/bzz/chapt3/topic_practice_ws/install/status_interfaces
+[0.168s] -- The C compiler identification is GNU 11.4.0
+[0.503s] -- The CXX compiler identification is GNU 11.4.0
+[0.727s] -- Detecting C compiler ABI info
+[0.835s] -- Detecting C compiler ABI info - done
+[0.840s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.840s] -- Detecting C compile features
+[0.841s] -- Detecting C compile features - done
+[0.845s] -- Detecting CXX compiler ABI info
+[0.958s] -- Detecting CXX compiler ABI info - done
+[0.962s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.963s] -- Detecting CXX compile features
+[0.963s] -- Detecting CXX compile features - done
+[0.969s] -- Found ament_cmake: 1.3.14 (/opt/ros/humble/share/ament_cmake/cmake)
+[1.080s] -- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+[2.012s] [31mCMake Error at CMakeLists.txt:10 (find_package):
+[2.012s]   By not providing "Findbuciltin_interfaces.cmake" in CMAKE_MODULE_PATH this
+[2.013s]   project has asked CMake to find a package configuration file provided by
+[2.013s]   "buciltin_interfaces", but CMake did not find one.
+[2.013s] 
+[2.013s]   Could not find a package configuration file provided by
+[2.013s]   "buciltin_interfaces" with any of the following names:
+[2.013s] 
+[2.013s]     buciltin_interfacesConfig.cmake
+[2.013s]     buciltin_interfaces-config.cmake
+[2.013s] 
+[2.013s]   Add the installation prefix of "buciltin_interfaces" to CMAKE_PREFIX_PATH
+[2.013s]   or set "buciltin_interfaces_DIR" to a directory containing one of the above
+[2.013s]   files.  If "buciltin_interfaces" provides a separate development package or
+[2.013s]   SDK, be sure it has been installed.
+[2.013s] 
+[2.013s] [0m
+[2.013s] -- Configuring incomplete, errors occurred!
+[2.013s] See also "/home/bzz/chapt3/topic_practice_ws/build/status_interfaces/CMakeFiles/CMakeOutput.log".
+[2.017s] Invoked command in '/home/bzz/chapt3/topic_practice_ws/build/status_interfaces' returned '1': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/bzz/chapt3/topic_practice_ws/src/status_interfaces -DCMAKE_INSTALL_PREFIX=/home/bzz/chapt3/topic_practice_ws/install/status_interfaces

@@ -1,0 +1,49 @@
+[0.061s] Invoking command in '/home/bzz/chapt3/topic_practice_ws/build/status_display': AMENT_PREFIX_PATH=/home/bzz/chapt3/topic_practice_ws/install/status_interfaces:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/bzz/chapt3/topic_practice_ws/install/status_interfaces:/opt/ros/humble LD_LIBRARY_PATH=/home/bzz/chapt3/topic_practice_ws/install/status_interfaces/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/bzz/chapt3/topic_practice_ws/install/status_interfaces/local/lib/python3.10/dist-packages:${PYTHONPATH} __trae_PS1=\n(TraeAI-6) \w [$?] $ /usr/bin/cmake /home/bzz/chapt3/topic_practice_ws/src/status_display -DCMAKE_INSTALL_PREFIX=/home/bzz/chapt3/topic_practice_ws/install/status_display
+[0.069s] -- Found ament_cmake: 1.3.14 (/opt/ros/humble/share/ament_cmake/cmake)
+[0.155s] -- Found rclcpp: 16.0.19 (/opt/ros/humble/share/rclcpp/cmake)
+[0.255s] -- Found rosidl_generator_c: 3.1.8 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+[0.257s] -- Found rosidl_adapter: 3.1.8 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[0.260s] -- Found rosidl_generator_cpp: 3.1.8 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+[0.267s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.276s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[0.297s] -- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+[0.298s] -- Found rmw_fastrtps_cpp: 6.2.10 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)
+[3.091s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[3.122s] -- Found status_interfaces: 0.0.0 (/home/bzz/chapt3/topic_practice_ws/install/status_interfaces/share/status_interfaces/cmake)
+[3.193s] -- Found ament_lint_auto: 0.12.15 (/opt/ros/humble/share/ament_lint_auto/cmake)
+[3.249s] -- Added test 'cppcheck' to perform static code analysis on C / C++ code
+[3.249s] -- Configured cppcheck include dirs: 
+[3.249s] -- Configured cppcheck exclude dirs and/or files: 
+[3.250s] -- Added test 'lint_cmake' to check CMake code style
+[3.251s] -- Added test 'uncrustify' to check C / C++ code style
+[3.251s] -- Configured uncrustify additional arguments: 
+[3.252s] -- Added test 'xmllint' to check XML markup files
+[3.253s] -- Configuring done
+[3.265s] -- Generating done
+[3.268s] -- Build files have been written to: /home/bzz/chapt3/topic_practice_ws/build/status_display
+[3.273s] Invoked command in '/home/bzz/chapt3/topic_practice_ws/build/status_display' returned '0': AMENT_PREFIX_PATH=/home/bzz/chapt3/topic_practice_ws/install/status_interfaces:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/bzz/chapt3/topic_practice_ws/install/status_interfaces:/opt/ros/humble LD_LIBRARY_PATH=/home/bzz/chapt3/topic_practice_ws/install/status_interfaces/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/bzz/chapt3/topic_practice_ws/install/status_interfaces/local/lib/python3.10/dist-packages:${PYTHONPATH} __trae_PS1=\n(TraeAI-6) \w [$?] $ /usr/bin/cmake /home/bzz/chapt3/topic_practice_ws/src/status_display -DCMAKE_INSTALL_PREFIX=/home/bzz/chapt3/topic_practice_ws/install/status_display
+[3.276s] Invoking command in '/home/bzz/chapt3/topic_practice_ws/build/status_display': AMENT_PREFIX_PATH=/home/bzz/chapt3/topic_practice_ws/install/status_interfaces:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/bzz/chapt3/topic_practice_ws/install/status_interfaces:/opt/ros/humble LD_LIBRARY_PATH=/home/bzz/chapt3/topic_practice_ws/install/status_interfaces/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/bzz/chapt3/topic_practice_ws/install/status_interfaces/local/lib/python3.10/dist-packages:${PYTHONPATH} __trae_PS1=\n(TraeAI-6) \w [$?] $ /usr/bin/cmake --build /home/bzz/chapt3/topic_practice_ws/build/status_display -- -j16 -l16
+[3.310s] [ 50%] [32mBuilding CXX object CMakeFiles/hello_qt.dir/src/hello_qt.cpp.o[0m
+[4.179s] [100%] [32m[1mLinking CXX executable hello_qt[0m
+[4.560s] [100%] Built target hello_qt
+[4.567s] Invoked command in '/home/bzz/chapt3/topic_practice_ws/build/status_display' returned '0': AMENT_PREFIX_PATH=/home/bzz/chapt3/topic_practice_ws/install/status_interfaces:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/bzz/chapt3/topic_practice_ws/install/status_interfaces:/opt/ros/humble LD_LIBRARY_PATH=/home/bzz/chapt3/topic_practice_ws/install/status_interfaces/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/bzz/chapt3/topic_practice_ws/install/status_interfaces/local/lib/python3.10/dist-packages:${PYTHONPATH} __trae_PS1=\n(TraeAI-6) \w [$?] $ /usr/bin/cmake --build /home/bzz/chapt3/topic_practice_ws/build/status_display -- -j16 -l16
+[4.573s] Invoking command in '/home/bzz/chapt3/topic_practice_ws/build/status_display': AMENT_PREFIX_PATH=/home/bzz/chapt3/topic_practice_ws/install/status_interfaces:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/bzz/chapt3/topic_practice_ws/install/status_interfaces:/opt/ros/humble LD_LIBRARY_PATH=/home/bzz/chapt3/topic_practice_ws/install/status_interfaces/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/bzz/chapt3/topic_practice_ws/install/status_interfaces/local/lib/python3.10/dist-packages:${PYTHONPATH} __trae_PS1=\n(TraeAI-6) \w [$?] $ /usr/bin/cmake --install /home/bzz/chapt3/topic_practice_ws/build/status_display
+[4.577s] -- Install configuration: ""
+[4.577s] -- Installing: /home/bzz/chapt3/topic_practice_ws/install/status_display/lib/status_display/hello_qt
+[4.578s] -- Set runtime path of "/home/bzz/chapt3/topic_practice_ws/install/status_display/lib/status_display/hello_qt" to ""
+[4.578s] -- Installing: /home/bzz/chapt3/topic_practice_ws/install/status_display/share/ament_index/resource_index/package_run_dependencies/status_display
+[4.578s] -- Installing: /home/bzz/chapt3/topic_practice_ws/install/status_display/share/ament_index/resource_index/parent_prefix_path/status_display
+[4.578s] -- Installing: /home/bzz/chapt3/topic_practice_ws/install/status_display/share/status_display/environment/ament_prefix_path.sh
+[4.579s] -- Installing: /home/bzz/chapt3/topic_practice_ws/install/status_display/share/status_display/environment/ament_prefix_path.dsv
+[4.579s] -- Installing: /home/bzz/chapt3/topic_practice_ws/install/status_display/share/status_display/environment/path.sh
+[4.579s] -- Installing: /home/bzz/chapt3/topic_practice_ws/install/status_display/share/status_display/environment/path.dsv
+[4.579s] -- Installing: /home/bzz/chapt3/topic_practice_ws/install/status_display/share/status_display/local_setup.bash
+[4.579s] -- Installing: /home/bzz/chapt3/topic_practice_ws/install/status_display/share/status_display/local_setup.sh
+[4.579s] -- Installing: /home/bzz/chapt3/topic_practice_ws/install/status_display/share/status_display/local_setup.zsh
+[4.579s] -- Installing: /home/bzz/chapt3/topic_practice_ws/install/status_display/share/status_display/local_setup.dsv
+[4.579s] -- Installing: /home/bzz/chapt3/topic_practice_ws/install/status_display/share/status_display/package.dsv
+[4.580s] -- Installing: /home/bzz/chapt3/topic_practice_ws/install/status_display/share/ament_index/resource_index/packages/status_display
+[4.580s] -- Installing: /home/bzz/chapt3/topic_practice_ws/install/status_display/share/status_display/cmake/status_displayConfig.cmake
+[4.580s] -- Installing: /home/bzz/chapt3/topic_practice_ws/install/status_display/share/status_display/cmake/status_displayConfig-version.cmake
+[4.580s] -- Installing: /home/bzz/chapt3/topic_practice_ws/install/status_display/share/status_display/package.xml
+[4.582s] Invoked command in '/home/bzz/chapt3/topic_practice_ws/build/status_display' returned '0': AMENT_PREFIX_PATH=/home/bzz/chapt3/topic_practice_ws/install/status_interfaces:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/bzz/chapt3/topic_practice_ws/install/status_interfaces:/opt/ros/humble LD_LIBRARY_PATH=/home/bzz/chapt3/topic_practice_ws/install/status_interfaces/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/bzz/chapt3/topic_practice_ws/install/status_interfaces/local/lib/python3.10/dist-packages:${PYTHONPATH} __trae_PS1=\n(TraeAI-6) \w [$?] $ /usr/bin/cmake --install /home/bzz/chapt3/topic_practice_ws/build/status_display

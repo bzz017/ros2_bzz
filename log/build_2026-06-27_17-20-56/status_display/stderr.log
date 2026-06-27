@@ -1,0 +1,24 @@
+[01m[K/home/bzz/chapt3/topic_practice_ws/src/status_display/src/sys_status_display.cpp:34:6:[m[K [01;31m[Kerror: [m[Kexpected ‘[01m[K;[m[K’ after class definition
+   34 |     }
+      |      [01;31m[K^[m[K
+      |      [32m[K;[m[K
+[01m[K/home/bzz/chapt3/topic_practice_ws/src/status_display/src/sys_status_display.cpp:[m[K In constructor ‘[01m[KSystemStatusDisplay::SystemStatusDisplay(const string&)[m[K’:
+[01m[K/home/bzz/chapt3/topic_practice_ws/src/status_display/src/sys_status_display.cpp:26:25:[m[K [01;31m[Kerror: [m[K‘[01m[KgetMessage[m[K’ was not declared in this scope
+   26 |    label_->setText([01;31m[KgetMessage[m[K(std::make_shared<SystemStatus>()));
+      |                    [01;31m[K^~~~~~~~~~[m[K
+
+[01m[K/home/bzz/chapt3/topic_practice_ws/src/status_display/src/sys_status_display.cpp:[m[K In member function ‘[01m[Kvoid SystemStatusDisplay::on_system_status(status_interfaces::msg::SystemStatus_<std::allocator<void> >::SharedPtr)[m[K’:
+[01m[K/home/bzz/chapt3/topic_practice_ws/src/status_display/src/sys_status_display.cpp:31:27:[m[K [01;31m[Kerror: [m[K‘[01m[KgetMessage[m[K’ was not declared in this scope; did you mean ‘[01m[Kmessage[m[K’?
+   31 |  QString message = [01;31m[KgetMessage[m[K(msg);  // 获取系统状态消息
+      |                    [01;31m[K^~~~~~~~~~[m[K
+      |                    [32m[Kmessage[m[K
+[01m[K/home/bzz/chapt3/topic_practice_ws/src/status_display/src/sys_status_display.cpp:[m[K At global scope:
+[01m[K/home/bzz/chapt3/topic_practice_ws/src/status_display/src/sys_status_display.cpp:36:1:[m[K [01;31m[Kerror: [m[Kexpected unqualified-id before ‘[01m[Kprivate[m[K’
+   36 | [01;31m[Kprivate[m[K:
+      | [01;31m[K^~~~~~~[m[K
+[01m[K/home/bzz/chapt3/topic_practice_ws/src/status_display/src/sys_status_display.cpp:59:1:[m[K [01;31m[Kerror: [m[Kexpected declaration before ‘[01m[K}[m[K’ token
+   59 | [01;31m[K}[m[K;
+      | [01;31m[K^[m[K
+gmake[2]: *** [CMakeFiles/sys_status_display.dir/build.make:90: CMakeFiles/sys_status_display.dir/src/sys_status_display.cpp.o] Error 1
+gmake[1]: *** [CMakeFiles/Makefile2:167: CMakeFiles/sys_status_display.dir/all] Error 2
+gmake: *** [Makefile:146: all] Error 2

@@ -1,0 +1,32 @@
+[0.047s] Invoking command in '/home/bzz/chapt3/topic_practice_ws/build/status_display': CMAKE_PREFIX_PATH=/home/bzz/chapt3/topic_practice_ws/install/status_interfaces:/home/bzz/chapt3/topic_practice_ws/install/status_display:/home/bzz/chapt3/topic_practice_ws/install/status_publisher:/opt/ros/humble /usr/bin/cmake --build /home/bzz/chapt3/topic_practice_ws/build/status_display -- -j16 -l16
+[0.074s] [ 25%] [34m[1mAutomatic MOC for target hello_qt[0m
+[0.074s] [ 25%] [34m[1mAutomatic MOC for target sys_status_display[0m
+[0.086s] [ 25%] Built target hello_qt_autogen
+[0.086s] [ 25%] Built target sys_status_display_autogen
+[0.095s] [35m[1mConsolidate compiler generated dependencies of target sys_status_display[0m
+[0.100s] [ 62%] Built target hello_qt
+[0.106s] [ 75%] [32mBuilding CXX object CMakeFiles/sys_status_display.dir/src/sys_status_display.cpp.o[0m
+[6.597s] [ 87%] [32m[1mLinking CXX executable sys_status_display[0m
+[7.149s] [100%] Built target sys_status_display
+[7.157s] Invoked command in '/home/bzz/chapt3/topic_practice_ws/build/status_display' returned '0': CMAKE_PREFIX_PATH=/home/bzz/chapt3/topic_practice_ws/install/status_interfaces:/home/bzz/chapt3/topic_practice_ws/install/status_display:/home/bzz/chapt3/topic_practice_ws/install/status_publisher:/opt/ros/humble /usr/bin/cmake --build /home/bzz/chapt3/topic_practice_ws/build/status_display -- -j16 -l16
+[7.158s] Invoking command in '/home/bzz/chapt3/topic_practice_ws/build/status_display': CMAKE_PREFIX_PATH=/home/bzz/chapt3/topic_practice_ws/install/status_interfaces:/home/bzz/chapt3/topic_practice_ws/install/status_display:/home/bzz/chapt3/topic_practice_ws/install/status_publisher:/opt/ros/humble /usr/bin/cmake --install /home/bzz/chapt3/topic_practice_ws/build/status_display
+[7.164s] -- Install configuration: ""
+[7.164s] -- Up-to-date: /home/bzz/chapt3/topic_practice_ws/install/status_display/lib/status_display/hello_qt
+[7.164s] -- Installing: /home/bzz/chapt3/topic_practice_ws/install/status_display/lib/status_display/sys_status_display
+[7.166s] -- Set runtime path of "/home/bzz/chapt3/topic_practice_ws/install/status_display/lib/status_display/sys_status_display" to ""
+[7.166s] -- Up-to-date: /home/bzz/chapt3/topic_practice_ws/install/status_display/share/ament_index/resource_index/package_run_dependencies/status_display
+[7.166s] -- Up-to-date: /home/bzz/chapt3/topic_practice_ws/install/status_display/share/ament_index/resource_index/parent_prefix_path/status_display
+[7.166s] -- Up-to-date: /home/bzz/chapt3/topic_practice_ws/install/status_display/share/status_display/environment/ament_prefix_path.sh
+[7.166s] -- Up-to-date: /home/bzz/chapt3/topic_practice_ws/install/status_display/share/status_display/environment/ament_prefix_path.dsv
+[7.166s] -- Up-to-date: /home/bzz/chapt3/topic_practice_ws/install/status_display/share/status_display/environment/path.sh
+[7.167s] -- Up-to-date: /home/bzz/chapt3/topic_practice_ws/install/status_display/share/status_display/environment/path.dsv
+[7.167s] -- Up-to-date: /home/bzz/chapt3/topic_practice_ws/install/status_display/share/status_display/local_setup.bash
+[7.167s] -- Up-to-date: /home/bzz/chapt3/topic_practice_ws/install/status_display/share/status_display/local_setup.sh
+[7.167s] -- Up-to-date: /home/bzz/chapt3/topic_practice_ws/install/status_display/share/status_display/local_setup.zsh
+[7.167s] -- Up-to-date: /home/bzz/chapt3/topic_practice_ws/install/status_display/share/status_display/local_setup.dsv
+[7.167s] -- Installing: /home/bzz/chapt3/topic_practice_ws/install/status_display/share/status_display/package.dsv
+[7.167s] -- Up-to-date: /home/bzz/chapt3/topic_practice_ws/install/status_display/share/ament_index/resource_index/packages/status_display
+[7.167s] -- Up-to-date: /home/bzz/chapt3/topic_practice_ws/install/status_display/share/status_display/cmake/status_displayConfig.cmake
+[7.167s] -- Up-to-date: /home/bzz/chapt3/topic_practice_ws/install/status_display/share/status_display/cmake/status_displayConfig-version.cmake
+[7.167s] -- Up-to-date: /home/bzz/chapt3/topic_practice_ws/install/status_display/share/status_display/package.xml
+[7.168s] Invoked command in '/home/bzz/chapt3/topic_practice_ws/build/status_display' returned '0': CMAKE_PREFIX_PATH=/home/bzz/chapt3/topic_practice_ws/install/status_interfaces:/home/bzz/chapt3/topic_practice_ws/install/status_display:/home/bzz/chapt3/topic_practice_ws/install/status_publisher:/opt/ros/humble /usr/bin/cmake --install /home/bzz/chapt3/topic_practice_ws/build/status_display

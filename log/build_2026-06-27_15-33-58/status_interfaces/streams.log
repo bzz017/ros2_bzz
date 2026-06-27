@@ -1,0 +1,189 @@
+[0.009s] Invoking command in '/home/bzz/chapt3/topic_practice_ws/build/status_interfaces': CMAKE_PREFIX_PATH=/opt/ros/humble __trae_PS1=\n(TraeAI-7) \w [$?] $ /usr/bin/cmake /home/bzz/chapt3/topic_practice_ws/src/status_interfaces -DCMAKE_EXPORT_COMPILE_COMMANDS=ON -DCMAKE_INSTALL_PREFIX=/home/bzz/chapt3/topic_practice_ws/install/status_interfaces
+[0.036s] -- Found ament_cmake: 1.3.14 (/opt/ros/humble/share/ament_cmake/cmake)
+[0.143s] -- Found builtin_interfaces: 1.2.2 (/opt/ros/humble/share/builtin_interfaces/cmake)
+[0.257s] -- Found rosidl_generator_c: 3.1.8 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+[0.261s] -- Found rosidl_adapter: 3.1.8 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[0.267s] -- Found rosidl_generator_cpp: 3.1.8 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+[0.277s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.288s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[0.298s] -- Found rosidl_default_generators: 1.2.1 (/opt/ros/humble/share/rosidl_default_generators/cmake)
+[0.463s] -- Found ament_cmake_ros: 0.10.0 (/opt/ros/humble/share/ament_cmake_ros/cmake)
+[0.664s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.740s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[0.756s] -- Found python_cmake_module: 0.10.0 (/opt/ros/humble/share/python_cmake_module/cmake)
+[0.773s] -- Using PYTHON_EXECUTABLE: /usr/bin/python3
+[0.773s] -- Using PYTHON_INCLUDE_DIRS: /usr/include/python3.10
+[0.773s] -- Using PYTHON_LIBRARIES: /usr/lib/x86_64-linux-gnu/libpython3.10.so
+[0.818s] -- Found ament_lint_auto: 0.12.15 (/opt/ros/humble/share/ament_lint_auto/cmake)
+[0.832s] -- Added test 'lint_cmake' to check CMake code style
+[0.832s] -- Added test 'xmllint' to check XML markup files
+[0.835s] -- Configuring done
+[0.867s] -- Generating done
+[0.875s] -- Build files have been written to: /home/bzz/chapt3/topic_practice_ws/build/status_interfaces
+[0.881s] Invoked command in '/home/bzz/chapt3/topic_practice_ws/build/status_interfaces' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble __trae_PS1=\n(TraeAI-7) \w [$?] $ /usr/bin/cmake /home/bzz/chapt3/topic_practice_ws/src/status_interfaces -DCMAKE_EXPORT_COMPILE_COMMANDS=ON -DCMAKE_INSTALL_PREFIX=/home/bzz/chapt3/topic_practice_ws/install/status_interfaces
+[0.883s] Invoking command in '/home/bzz/chapt3/topic_practice_ws/build/status_interfaces': CMAKE_PREFIX_PATH=/opt/ros/humble __trae_PS1=\n(TraeAI-7) \w [$?] $ /usr/bin/cmake --build /home/bzz/chapt3/topic_practice_ws/build/status_interfaces -- -j16 -l16
+[0.908s] Consolidate compiler generated dependencies of target status_interfaces__rosidl_generator_c
+[0.913s] [  3%] Built target status_interfaces__rs
+[0.914s] [  6%] Built target status_interfaces__cpp
+[0.915s] [ 15%] Built target status_interfaces__rosidl_generator_c
+[0.923s] Consolidate compiler generated dependencies of target status_interfaces__rosidl_typesupport_c
+[0.924s] Consolidate compiler generated dependencies of target status_interfaces__rosidl_typesupport_cpp
+[0.924s] Consolidate compiler generated dependencies of target status_interfaces__rosidl_typesupport_fastrtps_c
+[0.924s] Consolidate compiler generated dependencies of target status_interfaces__rosidl_typesupport_fastrtps_cpp
+[0.925s] Consolidate compiler generated dependencies of target status_interfaces__rosidl_typesupport_introspection_c
+[0.926s] [ 15%] Built target ament_cmake_python_copy_status_interfaces
+[0.926s] Consolidate compiler generated dependencies of target status_interfaces__rosidl_typesupport_introspection_cpp
+[0.931s] [ 25%] Built target status_interfaces__rosidl_typesupport_c
+[0.933s] [ 34%] Built target status_interfaces__rosidl_typesupport_fastrtps_c
+[0.934s] [ 43%] Built target status_interfaces__rosidl_typesupport_introspection_c
+[0.934s] [ 53%] Built target status_interfaces__rosidl_typesupport_fastrtps_cpp
+[0.935s] [ 62%] Built target status_interfaces__rosidl_typesupport_cpp
+[0.936s] [ 71%] Built target status_interfaces__rosidl_typesupport_introspection_cpp
+[0.949s] [ 71%] Built target status_interfaces
+[0.962s] [ 75%] Built target status_interfaces__py
+[0.970s] Consolidate compiler generated dependencies of target status_interfaces__rosidl_generator_py
+[0.977s] [ 81%] Built target status_interfaces__rosidl_generator_py
+[0.985s] Consolidate compiler generated dependencies of target status_interfaces__rosidl_typesupport_fastrtps_c__pyext
+[0.985s] Consolidate compiler generated dependencies of target status_interfaces__rosidl_typesupport_introspection_c__pyext
+[0.986s] Consolidate compiler generated dependencies of target status_interfaces__rosidl_typesupport_c__pyext
+[0.992s] [ 87%] Built target status_interfaces__rosidl_typesupport_fastrtps_c__pyext
+[0.993s] [ 93%] Built target status_interfaces__rosidl_typesupport_introspection_c__pyext
+[0.993s] [100%] Built target status_interfaces__rosidl_typesupport_c__pyext
+[1.071s] running egg_info
+[1.072s] writing status_interfaces.egg-info/PKG-INFO
+[1.072s] writing dependency_links to status_interfaces.egg-info/dependency_links.txt
+[1.072s] writing top-level names to status_interfaces.egg-info/top_level.txt
+[1.074s] reading manifest file 'status_interfaces.egg-info/SOURCES.txt'
+[1.075s] writing manifest file 'status_interfaces.egg-info/SOURCES.txt'
+[1.091s] [100%] Built target ament_cmake_python_build_status_interfaces_egg
+[1.098s] Invoked command in '/home/bzz/chapt3/topic_practice_ws/build/status_interfaces' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble __trae_PS1=\n(TraeAI-7) \w [$?] $ /usr/bin/cmake --build /home/bzz/chapt3/topic_practice_ws/build/status_interfaces -- -j16 -l16
+[1.105s] Invoking command in '/home/bzz/chapt3/topic_practice_ws/build/status_interfaces': CMAKE_PREFIX_PATH=/opt/ros/humble __trae_PS1=\n(TraeAI-7) \w [$?] $ /usr/bin/cmake --install /home/bzz/chapt3/topic_practice_ws/build/status_interfaces
+[1.109s] -- Install configuration: ""
+[1.109s] -- Up-to-date: /home/bzz/chapt3/topic_practice_ws/install/status_interfaces/share/ament_index/resource_index/rosidl_interfaces/status_interfaces
+[1.109s] -- Up-to-date: /home/bzz/chapt3/topic_practice_ws/install/status_interfaces/include/status_interfaces/status_interfaces
+[1.109s] -- Up-to-date: /home/bzz/chapt3/topic_practice_ws/install/status_interfaces/include/status_interfaces/status_interfaces/msg
+[1.109s] -- Up-to-date: /home/bzz/chapt3/topic_practice_ws/install/status_interfaces/include/status_interfaces/status_interfaces/msg/rosidl_generator_c__visibility_control.h
+[1.109s] -- Up-to-date: /home/bzz/chapt3/topic_practice_ws/install/status_interfaces/include/status_interfaces/status_interfaces/msg/detail
+[1.109s] -- Up-to-date: /home/bzz/chapt3/topic_practice_ws/install/status_interfaces/include/status_interfaces/status_interfaces/msg/detail/system_status__struct.h
+[1.110s] -- Up-to-date: /home/bzz/chapt3/topic_practice_ws/install/status_interfaces/include/status_interfaces/status_interfaces/msg/detail/system_status__functions.c
+[1.110s] -- Up-to-date: /home/bzz/chapt3/topic_practice_ws/install/status_interfaces/include/status_interfaces/status_interfaces/msg/detail/system_status__functions.h
+[1.110s] -- Up-to-date: /home/bzz/chapt3/topic_practice_ws/install/status_interfaces/include/status_interfaces/status_interfaces/msg/detail/system_status__type_support.h
+[1.110s] -- Up-to-date: /home/bzz/chapt3/topic_practice_ws/install/status_interfaces/include/status_interfaces/status_interfaces/msg/system_status.h
+[1.110s] -- Up-to-date: /home/bzz/chapt3/topic_practice_ws/install/status_interfaces/share/status_interfaces/environment/library_path.sh
+[1.110s] -- Installing: /home/bzz/chapt3/topic_practice_ws/install/status_interfaces/share/status_interfaces/environment/library_path.dsv
+[1.110s] -- Up-to-date: /home/bzz/chapt3/topic_practice_ws/install/status_interfaces/lib/libstatus_interfaces__rosidl_generator_c.so
+[1.110s] -- Up-to-date: /home/bzz/chapt3/topic_practice_ws/install/status_interfaces/include/status_interfaces/status_interfaces
+[1.110s] -- Up-to-date: /home/bzz/chapt3/topic_practice_ws/install/status_interfaces/include/status_interfaces/status_interfaces/msg
+[1.111s] -- Up-to-date: /home/bzz/chapt3/topic_practice_ws/install/status_interfaces/include/status_interfaces/status_interfaces/msg/rosidl_typesupport_fastrtps_c__visibility_control.h
+[1.111s] -- Up-to-date: /home/bzz/chapt3/topic_practice_ws/install/status_interfaces/include/status_interfaces/status_interfaces/msg/detail
+[1.111s] -- Up-to-date: /home/bzz/chapt3/topic_practice_ws/install/status_interfaces/include/status_interfaces/status_interfaces/msg/detail/system_status__rosidl_typesupport_fastrtps_c.h
+[1.111s] -- Up-to-date: /home/bzz/chapt3/topic_practice_ws/install/status_interfaces/lib/libstatus_interfaces__rosidl_typesupport_fastrtps_c.so
+[1.111s] -- Up-to-date: /home/bzz/chapt3/topic_practice_ws/install/status_interfaces/include/status_interfaces/status_interfaces
+[1.111s] -- Up-to-date: /home/bzz/chapt3/topic_practice_ws/install/status_interfaces/include/status_interfaces/status_interfaces/msg
+[1.111s] -- Up-to-date: /home/bzz/chapt3/topic_practice_ws/install/status_interfaces/include/status_interfaces/status_interfaces/msg/system_status.hpp
+[1.111s] -- Up-to-date: /home/bzz/chapt3/topic_practice_ws/install/status_interfaces/include/status_interfaces/status_interfaces/msg/detail
+[1.111s] -- Up-to-date: /home/bzz/chapt3/topic_practice_ws/install/status_interfaces/include/status_interfaces/status_interfaces/msg/detail/system_status__struct.hpp
+[1.111s] -- Up-to-date: /home/bzz/chapt3/topic_practice_ws/install/status_interfaces/include/status_interfaces/status_interfaces/msg/detail/system_status__type_support.hpp
+[1.111s] -- Up-to-date: /home/bzz/chapt3/topic_practice_ws/install/status_interfaces/include/status_interfaces/status_interfaces/msg/detail/system_status__builder.hpp
+[1.111s] -- Up-to-date: /home/bzz/chapt3/topic_practice_ws/install/status_interfaces/include/status_interfaces/status_interfaces/msg/detail/system_status__traits.hpp
+[1.111s] -- Up-to-date: /home/bzz/chapt3/topic_practice_ws/install/status_interfaces/include/status_interfaces/status_interfaces/msg/rosidl_generator_cpp__visibility_control.hpp
+[1.111s] -- Up-to-date: /home/bzz/chapt3/topic_practice_ws/install/status_interfaces/include/status_interfaces/status_interfaces
+[1.111s] -- Up-to-date: /home/bzz/chapt3/topic_practice_ws/install/status_interfaces/include/status_interfaces/status_interfaces/msg
+[1.111s] -- Up-to-date: /home/bzz/chapt3/topic_practice_ws/install/status_interfaces/include/status_interfaces/status_interfaces/msg/rosidl_typesupport_fastrtps_cpp__visibility_control.h
+[1.111s] -- Up-to-date: /home/bzz/chapt3/topic_practice_ws/install/status_interfaces/include/status_interfaces/status_interfaces/msg/detail
+[1.111s] -- Up-to-date: /home/bzz/chapt3/topic_practice_ws/install/status_interfaces/include/status_interfaces/status_interfaces/msg/detail/dds_fastrtps
+[1.111s] -- Up-to-date: /home/bzz/chapt3/topic_practice_ws/install/status_interfaces/include/status_interfaces/status_interfaces/msg/detail/system_status__rosidl_typesupport_fastrtps_cpp.hpp
+[1.112s] -- Up-to-date: /home/bzz/chapt3/topic_practice_ws/install/status_interfaces/lib/libstatus_interfaces__rosidl_typesupport_fastrtps_cpp.so
+[1.112s] -- Up-to-date: /home/bzz/chapt3/topic_practice_ws/install/status_interfaces/include/status_interfaces/status_interfaces
+[1.112s] -- Up-to-date: /home/bzz/chapt3/topic_practice_ws/install/status_interfaces/include/status_interfaces/status_interfaces/msg
+[1.112s] -- Up-to-date: /home/bzz/chapt3/topic_practice_ws/install/status_interfaces/include/status_interfaces/status_interfaces/msg/detail
+[1.112s] -- Up-to-date: /home/bzz/chapt3/topic_practice_ws/install/status_interfaces/include/status_interfaces/status_interfaces/msg/detail/system_status__type_support.c
+[1.112s] -- Up-to-date: /home/bzz/chapt3/topic_practice_ws/install/status_interfaces/include/status_interfaces/status_interfaces/msg/detail/system_status__rosidl_typesupport_introspection_c.h
+[1.112s] -- Up-to-date: /home/bzz/chapt3/topic_practice_ws/install/status_interfaces/include/status_interfaces/status_interfaces/msg/rosidl_typesupport_introspection_c__visibility_control.h
+[1.112s] -- Up-to-date: /home/bzz/chapt3/topic_practice_ws/install/status_interfaces/lib/libstatus_interfaces__rosidl_typesupport_introspection_c.so
+[1.112s] -- Up-to-date: /home/bzz/chapt3/topic_practice_ws/install/status_interfaces/lib/libstatus_interfaces__rosidl_typesupport_c.so
+[1.112s] -- Up-to-date: /home/bzz/chapt3/topic_practice_ws/install/status_interfaces/include/status_interfaces/status_interfaces
+[1.112s] -- Up-to-date: /home/bzz/chapt3/topic_practice_ws/install/status_interfaces/include/status_interfaces/status_interfaces/msg
+[1.112s] -- Up-to-date: /home/bzz/chapt3/topic_practice_ws/install/status_interfaces/include/status_interfaces/status_interfaces/msg/detail
+[1.113s] -- Up-to-date: /home/bzz/chapt3/topic_practice_ws/install/status_interfaces/include/status_interfaces/status_interfaces/msg/detail/system_status__rosidl_typesupport_introspection_cpp.hpp
+[1.113s] -- Up-to-date: /home/bzz/chapt3/topic_practice_ws/install/status_interfaces/include/status_interfaces/status_interfaces/msg/detail/system_status__type_support.cpp
+[1.113s] -- Up-to-date: /home/bzz/chapt3/topic_practice_ws/install/status_interfaces/lib/libstatus_interfaces__rosidl_typesupport_introspection_cpp.so
+[1.114s] -- Up-to-date: /home/bzz/chapt3/topic_practice_ws/install/status_interfaces/lib/libstatus_interfaces__rosidl_typesupport_cpp.so
+[1.114s] -- Up-to-date: /home/bzz/chapt3/topic_practice_ws/install/status_interfaces/share/status_interfaces/environment/pythonpath.sh
+[1.114s] -- Installing: /home/bzz/chapt3/topic_practice_ws/install/status_interfaces/share/status_interfaces/environment/pythonpath.dsv
+[1.114s] -- Up-to-date: /home/bzz/chapt3/topic_practice_ws/install/status_interfaces/local/lib/python3.10/dist-packages/status_interfaces-0.0.0-py3.10.egg-info
+[1.114s] -- Installing: /home/bzz/chapt3/topic_practice_ws/install/status_interfaces/local/lib/python3.10/dist-packages/status_interfaces-0.0.0-py3.10.egg-info/top_level.txt
+[1.114s] -- Installing: /home/bzz/chapt3/topic_practice_ws/install/status_interfaces/local/lib/python3.10/dist-packages/status_interfaces-0.0.0-py3.10.egg-info/PKG-INFO
+[1.114s] -- Installing: /home/bzz/chapt3/topic_practice_ws/install/status_interfaces/local/lib/python3.10/dist-packages/status_interfaces-0.0.0-py3.10.egg-info/SOURCES.txt
+[1.114s] -- Installing: /home/bzz/chapt3/topic_practice_ws/install/status_interfaces/local/lib/python3.10/dist-packages/status_interfaces-0.0.0-py3.10.egg-info/dependency_links.txt
+[1.114s] -- Up-to-date: /home/bzz/chapt3/topic_practice_ws/install/status_interfaces/local/lib/python3.10/dist-packages/status_interfaces
+[1.114s] -- Up-to-date: /home/bzz/chapt3/topic_practice_ws/install/status_interfaces/local/lib/python3.10/dist-packages/status_interfaces/msg
+[1.114s] -- Up-to-date: /home/bzz/chapt3/topic_practice_ws/install/status_interfaces/local/lib/python3.10/dist-packages/status_interfaces/msg/__init__.py
+[1.114s] -- Up-to-date: /home/bzz/chapt3/topic_practice_ws/install/status_interfaces/local/lib/python3.10/dist-packages/status_interfaces/msg/_system_status.py
+[1.115s] -- Up-to-date: /home/bzz/chapt3/topic_practice_ws/install/status_interfaces/local/lib/python3.10/dist-packages/status_interfaces/msg/_system_status_s.c
+[1.115s] -- Up-to-date: /home/bzz/chapt3/topic_practice_ws/install/status_interfaces/local/lib/python3.10/dist-packages/status_interfaces/status_interfaces_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so
+[1.115s] -- Up-to-date: /home/bzz/chapt3/topic_practice_ws/install/status_interfaces/local/lib/python3.10/dist-packages/status_interfaces/_status_interfaces_s.ep.rosidl_typesupport_c.c
+[1.115s] -- Installing: /home/bzz/chapt3/topic_practice_ws/install/status_interfaces/local/lib/python3.10/dist-packages/status_interfaces/__init__.py
+[1.115s] -- Up-to-date: /home/bzz/chapt3/topic_practice_ws/install/status_interfaces/local/lib/python3.10/dist-packages/status_interfaces/status_interfaces_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so
+[1.115s] -- Up-to-date: /home/bzz/chapt3/topic_practice_ws/install/status_interfaces/local/lib/python3.10/dist-packages/status_interfaces/_status_interfaces_s.ep.rosidl_typesupport_introspection_c.c
+[1.115s] -- Up-to-date: /home/bzz/chapt3/topic_practice_ws/install/status_interfaces/local/lib/python3.10/dist-packages/status_interfaces/status_interfaces_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so
+[1.115s] -- Up-to-date: /home/bzz/chapt3/topic_practice_ws/install/status_interfaces/local/lib/python3.10/dist-packages/status_interfaces/libstatus_interfaces__rosidl_generator_py.so
+[1.115s] -- Up-to-date: /home/bzz/chapt3/topic_practice_ws/install/status_interfaces/local/lib/python3.10/dist-packages/status_interfaces/_status_interfaces_s.ep.rosidl_typesupport_fastrtps_c.c
+[1.135s] Listing '/home/bzz/chapt3/topic_practice_ws/install/status_interfaces/local/lib/python3.10/dist-packages/status_interfaces'...
+[1.135s] Compiling '/home/bzz/chapt3/topic_practice_ws/install/status_interfaces/local/lib/python3.10/dist-packages/status_interfaces/__init__.py'...
+[1.136s] Listing '/home/bzz/chapt3/topic_practice_ws/install/status_interfaces/local/lib/python3.10/dist-packages/status_interfaces/msg'...
+[1.139s] -- Up-to-date: /home/bzz/chapt3/topic_practice_ws/install/status_interfaces/local/lib/python3.10/dist-packages/status_interfaces/status_interfaces_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so
+[1.139s] -- Up-to-date: /home/bzz/chapt3/topic_practice_ws/install/status_interfaces/local/lib/python3.10/dist-packages/status_interfaces/status_interfaces_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so
+[1.139s] -- Up-to-date: /home/bzz/chapt3/topic_practice_ws/install/status_interfaces/local/lib/python3.10/dist-packages/status_interfaces/status_interfaces_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so
+[1.140s] -- Up-to-date: /home/bzz/chapt3/topic_practice_ws/install/status_interfaces/lib/libstatus_interfaces__rosidl_generator_py.so
+[1.141s] -- Up-to-date: /home/bzz/chapt3/topic_practice_ws/install/status_interfaces/share/ament_index/resource_index/rust_packages/status_interfaces
+[1.141s] -- Up-to-date: /home/bzz/chapt3/topic_practice_ws/install/status_interfaces/share/status_interfaces/rust
+[1.141s] -- Up-to-date: /home/bzz/chapt3/topic_practice_ws/install/status_interfaces/share/status_interfaces/rust/src
+[1.141s] -- Up-to-date: /home/bzz/chapt3/topic_practice_ws/install/status_interfaces/share/status_interfaces/rust/src/msg.rs
+[1.141s] -- Up-to-date: /home/bzz/chapt3/topic_practice_ws/install/status_interfaces/share/status_interfaces/rust/src/msg
+[1.141s] -- Up-to-date: /home/bzz/chapt3/topic_practice_ws/install/status_interfaces/share/status_interfaces/rust/src/msg/rmw.rs
+[1.141s] -- Up-to-date: /home/bzz/chapt3/topic_practice_ws/install/status_interfaces/share/status_interfaces/rust/src/lib.rs
+[1.141s] -- Up-to-date: /home/bzz/chapt3/topic_practice_ws/install/status_interfaces/share/status_interfaces/rust/Cargo.toml
+[1.142s] -- Up-to-date: /home/bzz/chapt3/topic_practice_ws/install/status_interfaces/share/status_interfaces/rust/build.rs
+[1.142s] -- Up-to-date: /home/bzz/chapt3/topic_practice_ws/install/status_interfaces/share/status_interfaces/msg/SystemStatus.idl
+[1.142s] -- Up-to-date: /home/bzz/chapt3/topic_practice_ws/install/status_interfaces/share/status_interfaces/msg/SystemStatus.msg
+[1.142s] -- Up-to-date: /home/bzz/chapt3/topic_practice_ws/install/status_interfaces/share/ament_index/resource_index/package_run_dependencies/status_interfaces
+[1.142s] -- Installing: /home/bzz/chapt3/topic_practice_ws/install/status_interfaces/share/ament_index/resource_index/parent_prefix_path/status_interfaces
+[1.142s] -- Up-to-date: /home/bzz/chapt3/topic_practice_ws/install/status_interfaces/share/status_interfaces/environment/ament_prefix_path.sh
+[1.142s] -- Installing: /home/bzz/chapt3/topic_practice_ws/install/status_interfaces/share/status_interfaces/environment/ament_prefix_path.dsv
+[1.142s] -- Up-to-date: /home/bzz/chapt3/topic_practice_ws/install/status_interfaces/share/status_interfaces/environment/path.sh
+[1.142s] -- Installing: /home/bzz/chapt3/topic_practice_ws/install/status_interfaces/share/status_interfaces/environment/path.dsv
+[1.142s] -- Up-to-date: /home/bzz/chapt3/topic_practice_ws/install/status_interfaces/share/status_interfaces/local_setup.bash
+[1.142s] -- Up-to-date: /home/bzz/chapt3/topic_practice_ws/install/status_interfaces/share/status_interfaces/local_setup.sh
+[1.142s] -- Up-to-date: /home/bzz/chapt3/topic_practice_ws/install/status_interfaces/share/status_interfaces/local_setup.zsh
+[1.142s] -- Installing: /home/bzz/chapt3/topic_practice_ws/install/status_interfaces/share/status_interfaces/local_setup.dsv
+[1.142s] -- Installing: /home/bzz/chapt3/topic_practice_ws/install/status_interfaces/share/status_interfaces/package.dsv
+[1.142s] -- Up-to-date: /home/bzz/chapt3/topic_practice_ws/install/status_interfaces/share/ament_index/resource_index/packages/status_interfaces
+[1.143s] -- Up-to-date: /home/bzz/chapt3/topic_practice_ws/install/status_interfaces/share/status_interfaces/cmake/export_status_interfaces__rosidl_generator_cExport.cmake
+[1.143s] -- Up-to-date: /home/bzz/chapt3/topic_practice_ws/install/status_interfaces/share/status_interfaces/cmake/export_status_interfaces__rosidl_generator_cExport-noconfig.cmake
+[1.143s] -- Up-to-date: /home/bzz/chapt3/topic_practice_ws/install/status_interfaces/share/status_interfaces/cmake/export_status_interfaces__rosidl_typesupport_fastrtps_cExport.cmake
+[1.143s] -- Up-to-date: /home/bzz/chapt3/topic_practice_ws/install/status_interfaces/share/status_interfaces/cmake/export_status_interfaces__rosidl_typesupport_fastrtps_cExport-noconfig.cmake
+[1.143s] -- Up-to-date: /home/bzz/chapt3/topic_practice_ws/install/status_interfaces/share/status_interfaces/cmake/export_status_interfaces__rosidl_generator_cppExport.cmake
+[1.143s] -- Up-to-date: /home/bzz/chapt3/topic_practice_ws/install/status_interfaces/share/status_interfaces/cmake/export_status_interfaces__rosidl_typesupport_fastrtps_cppExport.cmake
+[1.143s] -- Up-to-date: /home/bzz/chapt3/topic_practice_ws/install/status_interfaces/share/status_interfaces/cmake/export_status_interfaces__rosidl_typesupport_fastrtps_cppExport-noconfig.cmake
+[1.143s] -- Up-to-date: /home/bzz/chapt3/topic_practice_ws/install/status_interfaces/share/status_interfaces/cmake/status_interfaces__rosidl_typesupport_introspection_cExport.cmake
+[1.143s] -- Up-to-date: /home/bzz/chapt3/topic_practice_ws/install/status_interfaces/share/status_interfaces/cmake/status_interfaces__rosidl_typesupport_introspection_cExport-noconfig.cmake
+[1.143s] -- Up-to-date: /home/bzz/chapt3/topic_practice_ws/install/status_interfaces/share/status_interfaces/cmake/status_interfaces__rosidl_typesupport_cExport.cmake
+[1.143s] -- Up-to-date: /home/bzz/chapt3/topic_practice_ws/install/status_interfaces/share/status_interfaces/cmake/status_interfaces__rosidl_typesupport_cExport-noconfig.cmake
+[1.144s] -- Up-to-date: /home/bzz/chapt3/topic_practice_ws/install/status_interfaces/share/status_interfaces/cmake/status_interfaces__rosidl_typesupport_introspection_cppExport.cmake
+[1.144s] -- Up-to-date: /home/bzz/chapt3/topic_practice_ws/install/status_interfaces/share/status_interfaces/cmake/status_interfaces__rosidl_typesupport_introspection_cppExport-noconfig.cmake
+[1.144s] -- Up-to-date: /home/bzz/chapt3/topic_practice_ws/install/status_interfaces/share/status_interfaces/cmake/status_interfaces__rosidl_typesupport_cppExport.cmake
+[1.144s] -- Up-to-date: /home/bzz/chapt3/topic_practice_ws/install/status_interfaces/share/status_interfaces/cmake/status_interfaces__rosidl_typesupport_cppExport-noconfig.cmake
+[1.144s] -- Up-to-date: /home/bzz/chapt3/topic_practice_ws/install/status_interfaces/share/status_interfaces/cmake/export_status_interfaces__rosidl_generator_pyExport.cmake
+[1.144s] -- Up-to-date: /home/bzz/chapt3/topic_practice_ws/install/status_interfaces/share/status_interfaces/cmake/export_status_interfaces__rosidl_generator_pyExport-noconfig.cmake
+[1.144s] -- Up-to-date: /home/bzz/chapt3/topic_practice_ws/install/status_interfaces/share/status_interfaces/cmake/rosidl_cmake-extras.cmake
+[1.145s] -- Up-to-date: /home/bzz/chapt3/topic_practice_ws/install/status_interfaces/share/status_interfaces/cmake/ament_cmake_export_dependencies-extras.cmake
+[1.145s] -- Up-to-date: /home/bzz/chapt3/topic_practice_ws/install/status_interfaces/share/status_interfaces/cmake/ament_cmake_export_include_directories-extras.cmake
+[1.145s] -- Up-to-date: /home/bzz/chapt3/topic_practice_ws/install/status_interfaces/share/status_interfaces/cmake/ament_cmake_export_libraries-extras.cmake
+[1.145s] -- Up-to-date: /home/bzz/chapt3/topic_practice_ws/install/status_interfaces/share/status_interfaces/cmake/ament_cmake_export_targets-extras.cmake
+[1.145s] -- Up-to-date: /home/bzz/chapt3/topic_practice_ws/install/status_interfaces/share/status_interfaces/cmake/rosidl_cmake_export_typesupport_targets-extras.cmake
+[1.145s] -- Up-to-date: /home/bzz/chapt3/topic_practice_ws/install/status_interfaces/share/status_interfaces/cmake/rosidl_cmake_export_typesupport_libraries-extras.cmake
+[1.146s] -- Up-to-date: /home/bzz/chapt3/topic_practice_ws/install/status_interfaces/share/status_interfaces/cmake/status_interfacesConfig.cmake
+[1.146s] -- Up-to-date: /home/bzz/chapt3/topic_practice_ws/install/status_interfaces/share/status_interfaces/cmake/status_interfacesConfig-version.cmake
+[1.146s] -- Up-to-date: /home/bzz/chapt3/topic_practice_ws/install/status_interfaces/share/status_interfaces/package.xml
+[1.147s] Invoked command in '/home/bzz/chapt3/topic_practice_ws/build/status_interfaces' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble __trae_PS1=\n(TraeAI-7) \w [$?] $ /usr/bin/cmake --install /home/bzz/chapt3/topic_practice_ws/build/status_interfaces

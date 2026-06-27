@@ -1,0 +1,20 @@
+[01m[K/home/bzz/chapt3/topic_practice_ws/src/status_display/src/sys_status_display.cpp:73:2:[m[K [01;31m[Kerror: [m[Kexpected ‘[01m[K}[m[K’ at end of input
+   73 | }
+      |  [01;31m[K^[m[K
+[01m[K/home/bzz/chapt3/topic_practice_ws/src/status_display/src/sys_status_display.cpp:15:1:[m[K [01;36m[Knote: [m[Kto match this ‘[01m[K{[m[K’
+   15 | [01;36m[K{[m[K
+      | [01;36m[K^[m[K
+[01m[K/home/bzz/chapt3/topic_practice_ws/src/status_display/src/sys_status_display.cpp:[m[K In member function ‘[01m[Kint SystemStatusDisplay::main(int, char**)[m[K’:
+[01m[K/home/bzz/chapt3/topic_practice_ws/src/status_display/src/sys_status_display.cpp:70:24:[m[K [01;31m[Kerror: [m[Kinvalid use of non-static member function ‘[01m[Kvoid SystemStatusDisplay::spin_thread_func(rclcpp::Node::SharedPtr)[m[K’
+   70 |     thread spin_thread([01;31m[Kspin_thread_func[m[K, node);
+      |                        [01;31m[K^~~~~~~~~~~~~~~~[m[K
+[01m[K/home/bzz/chapt3/topic_practice_ws/src/status_display/src/sys_status_display.cpp:59:6:[m[K [01;36m[Knote: [m[Kdeclared here
+   59 | void [01;36m[Kspin_thread_func[m[K(rclcpp::Node::SharedPtr node) {
+      |      [01;36m[K^~~~~~~~~~~~~~~~[m[K
+[01m[K/home/bzz/chapt3/topic_practice_ws/src/status_display/src/sys_status_display.cpp:[m[K At global scope:
+[01m[K/home/bzz/chapt3/topic_practice_ws/src/status_display/src/sys_status_display.cpp:73:2:[m[K [01;31m[Kerror: [m[Kexpected unqualified-id at end of input
+   73 | }
+      |  [01;31m[K^[m[K
+gmake[2]: *** [CMakeFiles/sys_status_display.dir/build.make:90: CMakeFiles/sys_status_display.dir/src/sys_status_display.cpp.o] Error 1
+gmake[1]: *** [CMakeFiles/Makefile2:167: CMakeFiles/sys_status_display.dir/all] Error 2
+gmake: *** [Makefile:146: all] Error 2

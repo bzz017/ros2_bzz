@@ -1,0 +1,12 @@
+[31mCMake Error at CMakeLists.txt:12 (find_package):
+  Found package configuration file:
+
+    /usr/lib/x86_64-linux-gnu/cmake/Qt5/Qt5Config.cmake
+
+  but it set Qt5_FOUND to FALSE so package "Qt5" is considered to be NOT
+  FOUND.  Reason given by package:
+
+  The Qt5 package requires at least one component
+
+
+[0m

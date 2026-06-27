@@ -1,0 +1,5 @@
+[ 12%] [34m[1mAutomatic MOC for target sys_status_display[0m
+[ 25%] [34m[1mAutomatic MOC for target hello_qt[0m
+[ 25%] Built target hello_qt_autogen
+[ 25%] Built target sys_status_display_autogen
+[ 37%] [32mBuilding CXX object CMakeFiles/sys_status_display.dir/src/sys_status_display.cpp.o[0m

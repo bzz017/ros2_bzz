@@ -1,0 +1,32 @@
+[0.204s] Invoking command in '/home/bzz/chapt3/topic_practice_ws/build/status_display': CMAKE_PREFIX_PATH=/home/bzz/chapt3/topic_practice_ws/install/status_interfaces:/home/bzz/chapt3/topic_practice_ws/install/status_display:/home/bzz/chapt3/topic_practice_ws/install/status_publisher:/opt/ros/humble /usr/bin/cmake --build /home/bzz/chapt3/topic_practice_ws/build/status_display -- -j16 -l16
+[0.253s] [ 12%] [34m[1mAutomatic MOC for target hello_qt[0m
+[0.254s] [ 25%] [34m[1mAutomatic MOC for target sys_status_display[0m
+[0.265s] AutoMoc warning
+[0.265s] ---------------
+[0.265s] "SRC:/src/sys_status_display.cpp"
+[0.265s] includes the moc file "sys_status_display.moc", but does not contain a Q_OBJECT, Q_GADGET, Q_NAMESPACE or Q_NAMESPACE_EXPORT macro.
+[0.265s] 
+[0.274s] [ 25%] Built target hello_qt_autogen
+[0.292s] [ 62%] Built target hello_qt
+[0.462s] AutoMoc: /home/bzz/chapt3/topic_practice_ws/src/status_display/src/sys_status_display.cpp:0: Note: No relevant classes found. No output generated.
+[0.469s] [ 62%] Built target sys_status_display_autogen
+[0.478s] [35m[1mConsolidate compiler generated dependencies of target sys_status_display[0m
+[0.489s] [ 75%] [32mBuilding CXX object CMakeFiles/sys_status_display.dir/src/sys_status_display.cpp.o[0m
+[2.559s] [01m[K/home/bzz/chapt3/topic_practice_ws/src/status_display/src/sys_status_display.cpp:[m[K In constructor ‘[01m[KSystemStatusDisplay::SystemStatusDisplay(const string&)[m[K’:
+[2.560s] [01m[K/home/bzz/chapt3/topic_practice_ws/src/status_display/src/sys_status_display.cpp:26:25:[m[K [01;31m[Kerror: [m[K‘[01m[KgetMessage[m[K’ was not declared in this scope
+[2.560s]    26 |    label_->setText([01;31m[KgetMessage[m[K(std::make_shared<SystemStatus>()));
+[2.560s]       |                    [01;31m[K^~~~~~~~~~[m[K
+[2.560s] 
+[2.565s] [01m[K/home/bzz/chapt3/topic_practice_ws/src/status_display/src/sys_status_display.cpp:[m[K In member function ‘[01m[Kvoid SystemStatusDisplay::on_system_status(status_interfaces::msg::SystemStatus_<std::allocator<void> >::SharedPtr)[m[K’:
+[2.565s] [01m[K/home/bzz/chapt3/topic_practice_ws/src/status_display/src/sys_status_display.cpp:31:27:[m[K [01;31m[Kerror: [m[K‘[01m[KgetMessage[m[K’ was not declared in this scope; did you mean ‘[01m[Kmessage[m[K’?
+[2.565s]    31 |  QString message = [01;31m[KgetMessage[m[K(msg);  // 获取系统状态消息
+[2.565s]       |                    [01;31m[K^~~~~~~~~~[m[K
+[2.565s]       |                    [32m[Kmessage[m[K
+[2.567s] [01m[K/home/bzz/chapt3/topic_practice_ws/src/status_display/src/sys_status_display.cpp:[m[K At global scope:
+[2.567s] [01m[K/home/bzz/chapt3/topic_practice_ws/src/status_display/src/sys_status_display.cpp:36:1:[m[K [01;31m[Kerror: [m[Kexpected unqualified-id before ‘[01m[Kprivate[m[K’
+[2.567s]    36 | [01;31m[Kprivate[m[K:
+[2.567s]       | [01;31m[K^~~~~~~[m[K
+[4.333s] gmake[2]: *** [CMakeFiles/sys_status_display.dir/build.make:90: CMakeFiles/sys_status_display.dir/src/sys_status_display.cpp.o] Error 1
+[4.334s] gmake[1]: *** [CMakeFiles/Makefile2:167: CMakeFiles/sys_status_display.dir/all] Error 2
+[4.334s] gmake: *** [Makefile:146: all] Error 2
+[4.336s] Invoked command in '/home/bzz/chapt3/topic_practice_ws/build/status_display' returned '2': CMAKE_PREFIX_PATH=/home/bzz/chapt3/topic_practice_ws/install/status_interfaces:/home/bzz/chapt3/topic_practice_ws/install/status_display:/home/bzz/chapt3/topic_practice_ws/install/status_publisher:/opt/ros/humble /usr/bin/cmake --build /home/bzz/chapt3/topic_practice_ws/build/status_display -- -j16 -l16
